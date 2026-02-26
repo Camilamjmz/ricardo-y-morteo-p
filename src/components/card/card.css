@@ -1,0 +1,69 @@
+/* ====== CONTENEDOR PRINCIPAL DE LA TARJETA ====== */
+.card{
+    display: flex;              /* Hace que los elementos hijos (imagen e info) 
+                                   se acomoden en fila (horizontalmente) */
+
+    align-items: center;        /* Centra verticalmente la imagen y el texto 
+                                   dentro de la tarjeta */
+
+    width: 500px;               /* Define el ancho de la tarjeta (la hace alargada) */
+
+    border: 1px solid #ccc;     /* Agrega un borde gris claro alrededor */
+
+    border-radius: 12px;        /* Redondea las esquinas de la tarjeta */
+
+    padding: 15px;              /* Agrega espacio interno entre el contenido y el borde */
+
+    margin: 10px;               /* Agrega espacio externo entre esta tarjeta y otras */
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1); 
+                                /* Agrega una sombra suave para que se vea más moderna */
+
+    background-color: white;    /* Fondo blanco */
+}
+
+
+/* ====== IMAGEN DENTRO DE LA TARJETA ====== */
+.card img{
+    width: 120px;               /* Ancho fijo de la imagen */
+
+    height: 120px;              /* Alto fijo de la imagen */
+
+    object-fit: cover;          /* Hace que la imagen no se deforme 
+                                   y se ajuste bien al tamaño */
+
+    border-radius: 10px;        /* Redondea las esquinas de la imagen */
+
+    margin-right: 20px;         /* Espacio entre la imagen y el texto */
+}
+
+
+/* ====== CONTENEDOR DE LA INFORMACIÓN (NOMBRE Y ESTADO) ====== */
+.infoCard{
+    display: flex;              /* Activa flexbox también aquí */
+
+    flex-direction: column;     /* Hace que el nombre y estado se acomoden 
+                                   uno debajo del otro */
+
+    justify-content: center;    /* Centra el contenido verticalmente */
+}
+
+
+/* ====== ESTILO DEL NOMBRE ====== */
+.infoCard h3{
+    margin: 0;                  /* Quita el margen por defecto del h3 */
+
+    font-size: 20px;            /* Tamaño de letra más grande */
+
+    color: #333;                /* Color gris oscuro */
+}
+
+
+/* ====== ESTILO DEL ESTADO ====== */
+.infoCard h5{
+    margin: 5px 0 0 0;          /* Margen solo arriba para separarlo del nombre */
+
+    font-size: 14px;            /* Tamaño de letra más pequeño */
+
+    color: gray;                /* Color gris */
+}

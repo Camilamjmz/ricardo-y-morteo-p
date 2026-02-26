@@ -1,0 +1,11 @@
+.cajita{
+    display: flex;              /* Activa flexbox */
+    flex-direction: column;     /* Las pone una debajo de otra */
+    align-items: center;        /* Centra las tarjetas horizontalmente */
+    gap: 25px;                  /* Espacio entre cada tarjeta */
+    padding: 40px 0; 
+}
+
+#root{
+    background-color: rgb(219, 194, 214);
+}
